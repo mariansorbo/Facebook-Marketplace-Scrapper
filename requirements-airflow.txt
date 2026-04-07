@@ -1,0 +1,15 @@
+# Solo dependencias del scraper que NO vienen (o alcanzan) con apache/airflow:2.8.1.
+# No incluir pydantic / pandas: la imagen de Airflow ya los trae; forzar versiones rompe el build o el runtime.
+# pydantic-settings: config/settings.py (BaseSettings); no viene como paquete importable en la imagen 2.8.1.
+pydantic-settings==2.2.1
+
+playwright==1.44.0
+playwright-stealth==1.0.6
+geopy==2.4.1
+unidecode==1.3.8
+python-dotenv==1.0.1
+aiofiles==23.2.1
+rich==13.7.1
+openpyxl==3.1.2
+PyYAML==6.0.1
+groq==0.13.1

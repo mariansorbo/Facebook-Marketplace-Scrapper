@@ -1,0 +1,82 @@
+# Plantillas de búsqueda (scraper por rango).
+#
+# Elegí una con FBM_TEMPLATE_ID (.env / docker-compose). El DAG diario ejecuta una rama por cada id.
+# `busqueda`: texto en la columna "busqueda" del Excel histórico (si se omite, se usa el id del template).
+# `explicacion`: nota legible sobre para qué sirve esta búsqueda (documentación / logs; opcional).
+# Cualquier campo puede sobrescribirse con variables FBM_* (tienen prioridad sobre el template).
+
+templates:
+  pedal_volumen:
+    busqueda: "Pedal volumen — Sarandí"
+    explicacion: "Pedales de volumen/expresión cerca de Sarandí; complementa equipos de guitarra/bajo."
+    query: "pedal volumen"
+    center_location: "Sarandí"
+    radius_km: 22
+    days_old: 1
+    max_posts: 10
+    no_detail: false
+    sequential: false
+    concurrency: 4
+    save_csv: true
+    preview_table: false
+    excel_path: ""
+
+  pedal_bajo:
+    busqueda: "Pedal bajo Aguilar — Sarandí"
+    explicacion: "Preamps/DI tipo Aguilar u similares para bajo eléctrico."
+    query: "Pedal Bajo Aguilar"
+    center_location: "Sarandí"
+    radius_km: 20
+    days_old: 1
+    max_posts: 10
+    no_detail: false
+    sequential: false
+    concurrency: 4
+    save_csv: true
+    preview_table: false
+    excel_path: ""
+
+  bajo_acustico:
+    busqueda: "Bajo acústico — Sarandí"
+    explicacion: "Instrumentos acústicos de bajo (fretless, contrabajo eléctrico acústico, etc.)."
+    query: "Bajo Acustico"
+    center_location: "Sarandí"
+    radius_km: 25
+    days_old: 1
+    max_posts: 10
+    no_detail: false
+    sequential: false
+    concurrency: 4
+    save_csv: true
+    preview_table: false
+    excel_path: ""
+
+  mandolina:
+    busqueda: "Mandolina — Sarandí"
+    explicacion: "Mandolinas y derivados en la zona."
+    query: "mandolina"
+    center_location: "Sarandí"
+    radius_km: 30
+    days_old: 1
+    max_posts: 10
+    no_detail: false
+    sequential: false
+    concurrency: 4
+    save_csv: true
+    preview_table: false
+    excel_path: ""
+
+  guitarra_12_cuerdas:
+    busqueda: "Guitarra 12 cuerdas — Sarandí"
+    explicacion: "Guitarras de doce cuerdas (doble curso) para folk, rock o similar."
+    query: "guitarra 12 cuerdas"
+    center_location: "Sarandí"
+    radius_km: 30
+    days_old: 1
+    max_posts: 10
+    no_detail: false
+    sequential: false
+    concurrency: 4
+    save_csv: true
+    preview_table: false
+    excel_path: ""

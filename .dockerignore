@@ -1,0 +1,15 @@
+venv
+.venv
+__pycache__
+*.pyc
+.git
+.env
+*.csv
+logs
+.pytest_cache
+.mypy_cache
+.idea
+.vscode
+data/*.csv
+data/*.xlsx
+airflow/logs

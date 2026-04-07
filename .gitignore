@@ -1,0 +1,43 @@
+# Entorno virtual
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Variables de entorno
+.env
+
+# Sesiones y cookies (NUNCA commitear)
+cookies/*.json
+
+# Datos scrapeados (nunca commitear resultados)
+data/*.json
+data/*.csv
+data/*.xlsx
+data/airflow_runs/
+data/*.db
+data/*.sqlite
+
+# Logs
+logs/*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# LibreOffice / Excel lock files
+.~lock.*
